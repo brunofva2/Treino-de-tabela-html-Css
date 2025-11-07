@@ -1,0 +1,7 @@
+/* Importa todos os demais arquivos Css */
+/* Importe das fontes */
+@import "./fontes.css";
+/* Css de Filtro */
+@import "./filtro.css";
+/* CSS do Tabela */
+@import "./tabela.css";
